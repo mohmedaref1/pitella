@@ -1,0 +1,16 @@
+# Pitella Landscape - robots.txt
+# https://pitella.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://pitella.com/sitemap.xml
+
+# Crawl delay (optional - be gentle on server)
+Crawl-delay: 10
+
+# Block common bot paths (not applicable for single page, but good practice)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
